@@ -9,6 +9,8 @@ Repeat these steps each time you want to monitor a new application. The workflow
 
 First, mouse click on the application to be monitored, then press "F11", confirm crop area and jobs done.
 
+Starting from version 1.2, you can let Hyper Monitor determine the crop area for you. This can be done by first clicking "Specify crop area" button or pressing "F11", then roughly specify an area for detection but don't confirm just yet. Afterwards, by pressing "A" key, the application will automatically find an optimal crop area within the area for detection you specified, you can repeatedly press "A" to gradually approximate to the best crop area or try specifying the area for detection once more if you don't like the result.
+
 # Using the control bar
 After you have launched a new monitor, by mousing over the monitor, you should see a control bar pops out. The control bar offers you various features to control the monitor, including closing and minimizing the monitor.
 
